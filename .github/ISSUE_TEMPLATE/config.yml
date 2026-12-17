@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: هيكل فريق المراجعة والأدوار
+    url: https://github.com/abdallahramadanm10-design/fahhemha-lee-review-team/blob/main/REVIEW_TEAM.md
+    about: الأدوار وسير المراجعة ومعايير «جاهز للنشر» قبل فتح أي طلب
+  - name: قائمة مراجعة اليوم (2 طويل + 2 قصير)
+    url: https://github.com/abdallahramadanm10-design/fahhemha-lee-review-team/blob/main/checklists/daily-2long-2short.md
+    about: القائمة اليومية للفيديوهات الأربعة وروابط النشر الثمانية

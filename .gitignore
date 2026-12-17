@@ -1,0 +1,19 @@
+# لا ترفع رندرات أو وسائط إنتاج كبيرة في هذا المستودع — اربطها من مساحة الإنتاج.
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+models/
+output/
+work/
+.DS_Store
